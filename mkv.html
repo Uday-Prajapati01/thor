@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel Logo with Thor Background</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Thor background image */
+            background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiD7rNiRQrhFE15muP2m28fclYuKbsSW3kivj0-7cpRL7mu1WC9F_7g05JD43TZB2GByIQGe4pduvSRr0zWLD3qq8pLRTiY1KT8AwOfFwcasZRLleXalQdZQYUlYU9KUoXjf4TqxOwcSY/s1600/Chris-Hemsworth-Thor-Art-by-PC-Designs.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            /* Dark overlay */
+            background-color: rgba(0, 0, 0, 0.5);
+            background-blend-mode: darken;
+
+            font-family: Impact, Arial Black, sans-serif;
+        }
+
+        .marvel-logo {
+            background: #ED1D24;
+            padding: 10px 40px;
+            color: white;
+            font-size: 80px;
+            letter-spacing: 5px;
+            border: 6px solid white;
+            text-transform: uppercase;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+            animation: pulse 2s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="marvel-logo">MARVEL THOR</div>
+
+</body>
+
+</html>
